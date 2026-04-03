@@ -1,0 +1,7 @@
+{
+  "name": "Heritage Script Translator",
+  "description": "An AI-powered application to recognize, enhance, and translate ancient handwritten manuscripts into modern languages with text-to-speech support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
